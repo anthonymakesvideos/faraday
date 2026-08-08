@@ -1,0 +1,25 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/Users/anthony/.espressif/v6.0.1/esp-idf/components/**",
+                "/Users/anthony/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/managed_components/espressif__mdns/tests/host_unit_test/stubs",
+                "/opt/homebrew/Cellar/sdl3/3.4.10/include/SDL3/**",
+                "/opt/homebrew/Cellar/sdl2-compat/2.32.70/include/SDL2/**",
+                "/opt/homebrew/Cellar/sdl3/3.4.10/include",
+                "/Users/anthony/Documents/Code/imgui/**",
+                "/Users/anthony/Documents/Code/implot/**",
+                "/Users/anthony/Documents/Code/faraday/esp32/plot/include/**",
+                "/opt/homebrew/Cellar/glfw/3.4/include/GLFW/**"
+            ],
+            "defines": [],
+            "compilerPath": "/usr/bin/gcc",
+            "cStandard": "c17",
+            "cppStandard": "gnu++20",
+            "intelliSenseMode": "linux-gcc-x64"
+        }
+    ],
+    "version": 4
+}
